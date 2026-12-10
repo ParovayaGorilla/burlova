@@ -1,0 +1,81 @@
+для планет сайт:
+https://postnauka.org/lists/76645
+
+
+
+
+ксс файл:
+
+
+
+/* Плавная прокрутка при клике на меню и отступ, чтобы шапка не закрывала заголовки */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+/* Шапка закреплена только наверху */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Главная широкая картинка перед вводным текстом */
+.hero-img {
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Блок Солнца с фото справа */
+.sun-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.sun-text {
+    flex: 1;
+}
+
+.sun-image img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 0 30px rgba(251, 191, 36, 0.35);
+}
+
+/* Карточки планет с круглыми иконками слева */
+.planet-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.planet-img {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 50%;
+    flex-shrink: 0;
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.25);
+}
+
+@media (max-width: 650px) {
+    .sun-content {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .planet-item {
+        flex-direction: column;
+        text-align: center;
+    }
+}
